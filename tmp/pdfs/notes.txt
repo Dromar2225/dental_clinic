@@ -1,0 +1,1108 @@
+\n=== PAGE 1 ===\nGHOSN DENTAL CLINIC — NEXT 
+GENERATION
+MASTER ENGINEERING, AUDIT, 
+REPAIR & DEVELOPMENT 
+PROMPT
+Role: Senior Flutter Architect + Dental 
+Software Engineer + DICOM/CBCT 
+Developer + UI/UX Designer + QA 
+Engineer
+You are responsible for transforming the 
+existing GHOSN DENTAL CLINIC application into 
+a premium, reliable, production-quality dental 
+clinic management system.
+This is an existing application. Your first 
+responsibility is to understand, audit, preserve, 
+\n=== PAGE 2 ===\nrepair, and improve the existing project.
+Do NOT start by replacing the entire application. 
+Do NOT destroy working features. Do NOT 
+fabricate successful tests. Do NOT implement 
+visual mockups in place of functional features.
+You must inspect the actual codebase, identify 
+the real problems, implement the necessary 
+changes, test them, and produce a working build.
+───
+1. PROJECT OBJECTIVES
+Transform the existing dental clinic application 
+into:
+GHOSN DENTAL CLINIC — NEXT GENERATION
+A professional dental clinic management 
+platform featuring:
+Patient management.
+
+\n=== PAGE 3 ===\nDental charts and odontograms.
+Clinical records.
+Treatment planning.
+Appointments.
+Dental prescriptions.
+Medical history and allergies.
+Dental imaging management.
+Advanced CBCT/DICOM viewer.
+Financial management.
+Payments and debts.
+Dental laboratory management.
+Doctors and staff management.
+Materials and inventory.
+Reports and analytics.
+Local database.
+Backup and restore.
+Optional future cloud synchronization.
+The application must be suitable for a real 
+dental clinic workflow.
+
+\n=== PAGE 4 ===\n2. FIRST TASK: COMPLETE 
+PROJECT AUDIT
+Before modifying anything, inspect the complete 
+project.
+Identify:
+Programming language and framework.
+Flutter and Dart versions.
+Project structure.
+Application architecture.
+Dependencies and package versions.
+Database implementation.
+Database schema.
+Data models.
+State management.
+Navigation system.
+Authentication and authorization.
+File storage.
+Image handling.
+
+\n=== PAGE 5 ===\nDICOM/CBCT implementation.
+Android permissions.
+Windows compatibility.
+iOS compatibility.
+Existing bugs.
+Incomplete features.
+Duplicate implementations.
+Performance problems.
+Inspect all important files, including:
+pubspec.yaml
+lib/
+android/
+windows/
+ios/
+assets/
+database files
+native plugins
+platform-specific configuration.
+
+\n=== PAGE 6 ===\nCreate:
+docs/PROJECT_AUDIT.md
+Include:
+Existing architecture.
+Existing features.
+Broken features.
+Missing features.
+Critical technical problems.
+Security problems.
+Recommended architecture.
+Implementation roadmap.
+IMPORTANT:
+The supplied APK is a reference for the existing 
+application.
+If source code is available, use it as the primary 
+development source.
+If only APK is available, inspect its package 
+metadata, assets, manifests, native libraries, and 
+accessible resources. Do not pretend that an 
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+\n=== PAGE 7 ===\nAPK is equivalent to editable Flutter source code.
+If the original source is missing, clearly explain 
+what can and cannot be recovered, and create a 
+separate reconstruction plan before proceeding.
+Never overwrite the original project without a 
+backup or Git checkpoint.
+3. DESIGN SYSTEM — PREMIUM 
+MEDICAL
+Redesign the application with a premium, 
+modern, professional dental software aesthetic.
+Visual direction:
+Dark emerald green.
+Elegant gold accents.
+Charcoal backgrounds.
+Soft neutral surfaces.
+High contrast typography.
+Subtle borders.
+Consistent spacing.
+
+\n=== PAGE 8 ===\nClean icons.
+Elegant transitions.
+Professional medical data visualization.
+Suggested design tokens:
+Primary emerald: #123D35 Secondary emerald: 
+#1C594B Gold: #C6A15B Dark background: 
+#111816 Surface: #1A2420 Elevated surface: 
+#222E29 Primary text: #F3F4EF Secondary text: 
+#AAB7AF Light background: #F5F7F4
+Use these as initial design tokens, not rigid 
+colors for every component.
+Create a centralized theme system.
+Requirements:
+Light mode.
+Dark mode.
+Responsive layouts.
+Tablet and desktop layouts.
+Consistent buttons.
+Consistent form fields.
+
+\n=== PAGE 9 ===\nConsistent cards.
+Consistent dialogs.
+Consistent tables.
+Consistent loading states.
+Empty states.
+Error states.
+Confirmation dialogs.
+Accessible text sizes.
+Keyboard navigation on desktop.
+Do not use excessive gradients, excessive 
+shadows, oversized cards, or decorative 
+animations.
+The application should look like professional 
+clinical software, not a generic admin dashboard.
+4. MULTI-PLATFORM 
+ARCHITECTURE
+Target platforms:
+
+\n=== PAGE 10 ===\nAndroid.
+Windows.
+iOS.
+Use Flutter and Dart.
+Build a clean and maintainable architecture.
+Preferred structure:
+lib/ core/ constants/ theme/ routing/ 
+localization/ errors/ utilities/ security/ 
+database/ storage/ backup/
+features/ dashboard/ patients/ appointments/ 
+clinical_records/ odontogram/ treatment_plans/ 
+prescriptions/ imaging/ cbct_viewer/ finance/ 
+doctors/ staff/ laboratories/ inventory/ reports/ 
+settings/
+shared/ widgets/ models/ services/
+Separate:
+UI.
+Business logic.
+1.
+2.
+3.
+
+\n=== PAGE 11 ===\nData access.
+Domain models.
+Platform-specific functionality.
+Use the existing state management system if it 
+is stable. Otherwise, select an appropriate 
+maintainable solution such as Riverpod or Bloc.
+Do not introduce unnecessary architectural 
+complexity.
+5. PATIENT MANAGEMENT
+Create a comprehensive patient management 
+system.
+Each patient profile must contain:
+A. Personal information:
+Patient ID.
+Full name.
+Gender.
+Date of birth.
+
+\n=== PAGE 12 ===\nPhone number.
+Address.
+Registration date.
+Optional profile photo.
+B. Medical history:
+Medical conditions.
+Chronic diseases.
+Allergies.
+Current medications.
+Previous surgeries.
+Relevant medical alerts.
+Clinical notes.
+C. Dental history:
+Previous treatments.
+Existing restorations.
+Missing teeth.
+Root canal treatments.
+Extractions.
+
+\n=== PAGE 13 ===\nPeriodontal conditions.
+Current complaints.
+D. Patient financial information:
+Total treatment cost.
+Amount paid.
+Outstanding balance.
+Payment history.
+E. Patient attachments:
+Clinical photographs.
+Panoramic radiographs.
+Periapical radiographs.
+CBCT studies.
+DICOM files.
+PDFs.
+Other clinical documents.
+F. Visit history:
+
+\n=== PAGE 14 ===\nVisit date.
+Responsible doctor.
+Diagnosis.
+Procedures.
+Prescriptions.
+Notes.
+Payments.
+The patient profile must be the central point 
+connecting all clinical and financial activities.
+Every attachment and treatment must be 
+associated with the correct patient.
+6. ADVANCED DENTAL 
+ODONTOGRAM
+Create a professional interactive FDI dental 
+chart.
+Requirements:
+Permanent teeth.
+
+\n=== PAGE 15 ===\nPrimary teeth.
+Correct FDI numbering.
+Individual tooth selection.
+Individual tooth surface selection.
+Mesial.
+Distal.
+Buccal.
+Lingual/Palatal.
+Occlusal/Incisal.
+Support clinical conditions:
+Caries.
+Existing restorations.
+Missing teeth.
+Extraction required.
+Root canal treatment.
+Crown.
+Bridge.
+Implant.
+Fracture.
+
+\n=== PAGE 16 ===\nTemporary restoration.
+Other configurable conditions.
+Each tooth must support:
+Clinical status.
+Surfaces.
+Treatment history.
+Notes.
+Planned procedures.
+Completed procedures.
+Use an anatomically understandable visual 
+representation.
+Do not create an inaccurate tooth diagram 
+simply for visual appearance.
+The odontogram must save changes and restore 
+them when reopening the patient profile.
+7. CLINICAL RECORDS AND 
+TREATMENT PLANS
+
+\n=== PAGE 17 ===\nImplement:
+Clinical examination.
+Diagnosis.
+Treatment planning.
+Treatment stages.
+Treatment status.
+Procedure history.
+Doctor notes.
+Clinical photographs.
+Before-and-after documentation.
+Each treatment plan should support:
+Procedure name.
+Tooth number.
+Diagnosis.
+Estimated cost.
+Actual cost.
+Assigned doctor.
+Planned date.
+
+\n=== PAGE 18 ===\nCompletion date.
+Status.
+Statuses:
+Planned.
+In progress.
+Completed.
+Cancelled.
+Maintain a clear distinction between proposed 
+and completed treatment.
+8. ADVANCED CBCT AND DICOM 
+VIEWER
+CRITICAL PRIORITY
+The existing CBCT workflow is currently 
+reported as non-functional.
+Investigate the complete workflow before 
+
+\n=== PAGE 19 ===\nimplementing a replacement.
+Trace:
+CBCT button.
+File picker.
+Folder picker.
+DICOM import.
+DICOM parsing.
+Series identification.
+Slice ordering.
+Image decoding.
+Image rendering.
+Viewer navigation.
+Patient association.
+File persistence.
+Identify the actual failure point.
+Inspect existing functions and components such 
+as:
+pickCbctSeries
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+\n=== PAGE 20 ===\npickDicomSeries
+EdDicomViewer
+IMEBRA
+Existing imaging services.
+These are investigation targets, not assumptions 
+about their actual behavior.
+8.1 DICOM IMPORT
+Support:
+Individual DICOM files.
+Multiple DICOM files.
+Complete DICOM folders.
+ZIP archives containing DICOM studies, if 
+supported safely.
+DICOM series.
+Multiple series within one study.
+Large imaging datasets.
+Handle:
+
+\n=== PAGE 21 ===\nMissing metadata.
+Invalid DICOM files.
+Unsupported transfer syntaxes.
+Duplicate slices.
+Incorrect file extensions.
+Incomplete series.
+Import cancellation.
+Insufficient storage.
+Corrupted archives.
+Do not identify DICOM files exclusively by their 
+extension.
+Inspect actual DICOM metadata and validate the 
+files.
+Preserve the original imported DICOM data.
+8.2 DICOM SERIES RECONSTRUCTION
+Correctly identify and order slices using image 
+orientation and position metadata.
+
+\n=== PAGE 22 ===\nUse appropriate DICOM attributes, including:
+StudyInstanceUID.
+SeriesInstanceUID.
+SOPInstanceUID.
+ImagePositionPatient.
+ImageOrientationPatient.
+PixelSpacing.
+SliceThickness.
+RescaleIntercept.
+RescaleSlope.
+Rows.
+Columns.
+TransferSyntaxUID.
+Do not assume that filenames or 
+InstanceNumber alone provide reliable spatial 
+ordering.
+Handle spacing and orientation correctly.
+Validate whether imported images represent a 
+complete volume.
+
+\n=== PAGE 23 ===\n8.3 MULTIPLANAR 
+RECONSTRUCTION (MPR)
+Implement:
+Axial view.
+Coronal view.
+Sagittal view.
+Requirements:
+Synchronized crosshairs.
+Slice navigation.
+Mouse wheel navigation.
+Touch gestures.
+Zoom.
+Pan.
+Window/Level where applicable.
+Slice position display.
+Pixel spacing information.
+Orientation indicators.
+
+\n=== PAGE 24 ===\nReset view.
+Fit to screen.
+Image inversion where appropriate.
+The three planes must represent the same 
+spatial volume and synchronize correctly.
+Do not implement fake MPR by displaying the 
+same image in three panels.
+If resampling is required, implement 
+geometrically correct resampling using the 
+DICOM spatial metadata.
+8.4 3D VOLUME RENDERING
+Implement a real volume-rendering pipeline if 
+technically supported.
+Required capabilities:
+3D reconstructed volume.
+Interactive rotation.
+Zoom.
+
+\n=== PAGE 25 ===\nPan.
+Adjustable rendering parameters.
+Volume cropping if supported.
+Presets for visualization.
+Reset camera.
+Screenshot export.
+Do not confuse surface rendering of an isolated 
+mesh with true volumetric rendering.
+Evaluate the existing IMEBRA integration and its 
+capabilities.
+If it cannot provide the required rendering 
+pipeline, investigate an appropriate native or 
+cross-platform rendering solution.
+Document the selected implementation and its 
+platform limitations.
+8.5 MEASUREMENT TOOLS
+Support:
+
+\n=== PAGE 26 ===\nLinear distance.
+Angle measurement.
+Point selection.
+Crosshair coordinates.
+Measurement labels.
+Measurement persistence.
+Measurement deletion.
+Screenshot with annotations.
+Measurements must use calibrated spatial 
+coordinates and correct units.
+Do not calculate physical distances directly from 
+screen pixels without applying the correct image 
+geometry and spacing.
+8.6 DENTAL CBCT CLINICAL TOOLS
+Design the architecture to support:
+Inferior alveolar nerve canal tracing.
+Implant planning.
+
+\n=== PAGE 27 ===\nImplant length and diameter measurements.
+Bone height measurements.
+Bone width measurements.
+Anatomical landmark marking.
+Tooth-root relationship assessment.
+These are advanced clinical tools.
+Implement only when accurate spatial geometry 
+and validation are available.
+Do not present automated nerve detection or 
+anatomical segmentation as clinically reliable 
+unless properly validated.
+All measurements and outputs must be clearly 
+identified as visualization and planning 
+assistance, not a substitute for professional 
+radiological interpretation.
+8.7 CBCT VIEWER UI
+Create a premium dedicated viewer.
+Suggested layout:
+
+\n=== PAGE 28 ===\nMain viewing workspace.
+Three synchronized MPR panels.
+Optional 3D panel.
+Study and series browser.
+Patient information.
+Measurement toolbar.
+Slice navigation controls.
+Display settings.
+Full-screen mode.
+Make the viewer usable on both desktop and 
+tablet.
+Use efficient memory management and 
+progressive image loading.
+Avoid decoding an entire large study into 
+memory without a controlled memory strategy.
+8.8 CBCT VALIDATION
+Create test datasets and automated tests for:
+
+\n=== PAGE 29 ===\nSingle-slice DICOM.
+Multi-slice DICOM.
+Different orientations.
+Non-square pixel spacing.
+Different slice spacing.
+Missing metadata.
+Invalid files.
+Multiple series.
+Large studies.
+ZIP import.
+Compare reconstructed geometry against 
+known reference data.
+If real clinical DICOM samples are unavailable, 
+use synthetic or public test datasets and clearly 
+document the limitations.
+Do not claim that the CBCT viewer is clinically 
+validated merely because it successfully opens 
+DICOM files.
+
+\n=== PAGE 30 ===\n9. APPOINTMENT MANAGEMENT
+Implement:
+Daily calendar.
+Weekly calendar.
+Monthly calendar.
+Patient selection.
+Doctor selection.
+Appointment duration.
+Treatment type.
+Notes.
+Status.
+Statuses:
+Scheduled.
+Confirmed.
+Arrived.
+In progress.
+Completed.
+
+\n=== PAGE 31 ===\nCancelled.
+No-show.
+Prevent conflicting appointments for the same 
+doctor or chair where applicable.
+Support appointment reminders through an 
+extensible notification service.
+10. PRESCRIPTIONS AND 
+MEDICATION SAFETY
+Implement professional dental prescriptions.
+Prescription information:
+Patient.
+Doctor.
+Date.
+Medication.
+Strength.
+Dose.
+Route.
+
+\n=== PAGE 32 ===\nFrequency.
+Duration.
+Instructions.
+Quantity.
+Add allergy alerts.
+Example:
+If a patient has a documented penicillin allergy, 
+display a prominent warning when a penicillin-
+class medication is selected.
+Amoxicillin must be included in the relevant 
+allergy warning logic.
+Use a structured medication and allergy model.
+Do not claim comprehensive drug-interaction 
+checking without a reliable, maintained clinical 
+database.
+Provide printable prescriptions with the clinic 
+identity.
+11. FINANCIAL MANAGEMENT
+
+\n=== PAGE 33 ===\nCreate a complete financial module.
+Patient accounting:
+Total treatment cost.
+Discounts.
+Payments.
+Partial payments.
+Outstanding debts.
+Refunds.
+Payment methods.
+Transaction history.
+Clinic accounting:
+Daily income.
+Monthly income.
+Expenses.
+Material purchases.
+Laboratory expenses.
+Salaries.
+Doctor commissions.
+
+\n=== PAGE 34 ===\nNet profit.
+Cash register.
+Every transaction must have:
+Unique identifier.
+Date and time.
+Amount.
+Transaction type.
+Related patient if applicable.
+Responsible user.
+Notes.
+Prevent duplicate transactions.
+Use database transactions for financial 
+operations.
+Maintain an auditable transaction history.
+12. DOCTORS AND STAFF
+Support:
+
+\n=== PAGE 35 ===\nDoctor profiles.
+Staff profiles.
+Roles.
+Permissions.
+Employment status.
+Commission configuration.
+Work schedules.
+Commission models:
+Percentage of completed treatment.
+Fixed amount per procedure.
+Configurable rules.
+Calculate commissions from completed and 
+eligible transactions, not simply from planned 
+treatments.
+Prevent unauthorized access to sensitive 
+financial information.
+
+\n=== PAGE 36 ===\n13. DENTAL LABORATORY 
+MANAGEMENT
+Support:
+Laboratory profiles.
+Patient association.
+Case type.
+Tooth number.
+Sending date.
+Expected delivery date.
+Actual delivery date.
+Cost.
+Payment status.
+Notes.
+Attachments.
+Track laboratory cases and outstanding 
+balances.
+
+\n=== PAGE 37 ===\n14. MATERIALS AND INVENTORY
+Implement:
+Material catalog.
+Categories.
+Suppliers.
+Purchase records.
+Quantity.
+Unit.
+Cost.
+Expiration date.
+Batch number.
+Minimum stock.
+Stock movements.
+Notifications:
+Low stock.
+Expiring materials.
+Expired materials.
+
+\n=== PAGE 38 ===\nMaintain stock movement history.
+Do not silently overwrite inventory quantities.
+15. DASHBOARD AND ANALYTICS
+Create a professional dashboard with:
+Today's appointments.
+Total patients.
+New patients.
+Pending treatments.
+Daily income.
+Monthly income.
+Outstanding debts.
+Laboratory cases.
+Inventory alerts.
+Doctor performance.
+Charts:
+Revenue trends.
+
+\n=== PAGE 39 ===\nExpenses.
+Treatment distribution.
+Patient growth.
+Payment status.
+All dashboard values must come from actual 
+database queries.
+Do not use hardcoded sample values in 
+production screens.
+Provide date filters and exportable reports.
+16. DATABASE AND LOCAL-FIRST 
+ARCHITECTURE
+The application must operate reliably without 
+internet access.
+Use an appropriate local database.
+Evaluate the existing database before changing 
+it.
+SQLite is acceptable, with a suitable persistence 
+layer.
+
+\n=== PAGE 40 ===\nRequirements:
+Structured relational schema.
+Foreign keys.
+Unique constraints.
+Indexes.
+Database migrations.
+Referential integrity.
+Transaction safety.
+Backup.
+Restore.
+Data validation.
+Preserve existing data.
+Do not delete or recreate the production 
+database during migrations.
+Implement migration tests.
+Separate patient records, clinical records, 
+imaging metadata, financial transactions, 
+inventory, and user permissions.
+For large imaging files, use file storage and 
+
+\n=== PAGE 41 ===\ndatabase references rather than storing entire 
+DICOM studies as ordinary database blobs 
+unless there is a justified reason.
+17. BACKUP AND RESTORE
+Implement:
+Manual backup.
+Scheduled backup where platform support 
+permits.
+Backup destination selection.
+Backup verification.
+Restore workflow.
+Backup history.
+Export of patient records.
+Protection against incomplete backups.
+A backup must include all required database 
+records and associated files.
+Use a consistent snapshot strategy to avoid 
+
+\n=== PAGE 42 ===\nmismatched database and attachment states.
+Do not report a backup as successful before 
+verifying its integrity.
+18. FUTURE CLOUD 
+SYNCHRONIZATION
+Design the application to support optional cloud 
+synchronization later.
+Use a local-first architecture.
+Prepare synchronization abstractions for:
+Patients.
+Appointments.
+Clinical records.
+Financial transactions.
+Inventory.
+Attachments.
+User changes.
+Plan for:
+
+\n=== PAGE 43 ===\nStable record identifiers.
+Sync status.
+Retry queues.
+Conflict detection.
+Conflict resolution.
+Deleted-record tracking.
+Audit logs.
+Do not make the application dependent on cloud 
+connectivity.
+Do not introduce a paid backend dependency 
+without explicit approval.
+Document future options such as Firebase or 
+Supabase without forcing their integration now.
+19. SECURITY AND PRIVACY
+The application contains sensitive medical and 
+financial information.
+Implement:
+
+\n=== PAGE 44 ===\nSecure local storage where supported.
+Encryption for sensitive data and backups.
+Role-based access control.
+Session management.
+Optional application lock.
+Audit logs.
+Secure file handling.
+Input validation.
+Protection against accidental deletion.
+Confirmation for destructive actions.
+Do not log passwords, patient medical details, or 
+sensitive imaging metadata unnecessarily.
+Avoid exposing patient information in 
+notifications or exported filenames.
+Use appropriate platform security mechanisms.
+20. LOCALIZATION
+Support:
+
+\n=== PAGE 45 ===\nArabic.
+English.
+Right-to-left layout.
+Left-to-right layout.
+All UI strings must use localization resources.
+Do not hardcode Arabic or English labels 
+throughout widgets.
+Ensure correct alignment of:
+Tables.
+Numbers.
+Dates.
+Forms.
+Navigation.
+Icons.
+Dialogs.
+Support appropriate date and number 
+formatting.
+
+\n=== PAGE 46 ===\n21. PERFORMANCE
+Optimize for real clinic workloads.
+Requirements:
+Efficient database queries.
+Pagination for large patient lists.
+Search optimization.
+Lazy loading.
+Image caching.
+Controlled memory usage.
+Background operations for expensive tasks.
+Responsive interface.
+No unnecessary rebuilds.
+Efficient DICOM decoding.
+Safe large-file imports.
+Avoid blocking the UI thread during DICOM 
+parsing or image reconstruction.
+Use isolates or native background processing 
+
+\n=== PAGE 47 ===\nwhere appropriate.
+22. TESTING AND QUALITY 
+ASSURANCE
+Create a proper testing strategy.
+Unit tests:
+Database operations.
+Patient models.
+Financial calculations.
+Commission calculations.
+Odontogram state.
+DICOM metadata parsing.
+DICOM geometry.
+Medication allergy warnings.
+Widget tests:
+Dashboard.
+Patient screens.
+
+\n=== PAGE 48 ===\nAppointment screens.
+Patient profile.
+Odontogram.
+CBCT viewer controls.
+Financial screens.
+Integration tests:
+Create patient.
+Edit patient.
+Register appointment.
+Complete treatment.
+Record payment.
+Attach clinical image.
+Import DICOM study.
+Open CBCT viewer.
+Backup.
+Restore.
+Test across supported platforms where the 
+required build environment exists.
+
+\n=== PAGE 49 ===\nRun:
+flutter analyze flutter test
+Also run platform-specific builds when available.
+Fix all critical errors and important warnings 
+introduced by your changes.
+Do not hide errors by disabling analyzers or tests.
+23. BUILD AND RELEASE
+Produce working release builds where 
+supported.
+Android:
+flutter build apk --release
+Windows:
+flutter build windows --release
+iOS:
+Build and signing require an appropriate macOS/
+Xcode environment.
+Do not claim that an iOS build was produced if 
+the required environment is unavailable.
+\n=== PAGE 50 ===\nPreserve the application package identifier 
+unless a change is explicitly necessary.
+Preserve existing application data compatibility.
+Provide:
+Release APK.
+Windows build if supported.
+Build instructions.
+Version number.
+Changelog.
+Installation instructions.
+Never overwrite the only original APK or project 
+copy.
+24. DOCUMENTATION
+Create:
+docs/PROJECT_AUDIT.md docs/
+ARCHITECTURE.md docs/
+DATABASE_SCHEMA.md docs/
+
+\n=== PAGE 51 ===\nCBCT_IMPLEMENTATION.md docs/
+CBCT_VALIDATION.md docs/SECURITY.md 
+docs/TESTING.md docs/
+BUILD_AND_RELEASE.md docs/
+CHANGELOG.md docs/ROADMAP.md
+Documentation must reflect the actual 
+implementation, not intended features that have 
+not been built.
+25. IMPLEMENTATION STRATEGY
+Work in controlled phases.
+PHASE 1 — INSPECTION
+Inspect the entire repository.
+Identify existing working features.
+Identify CBCT failure points.
+Document architecture.
+Create a backup or Git checkpoint.
+PHASE 2 — CRITICAL REPAIRS
+
+\n=== PAGE 52 ===\nFix existing build errors.
+Fix navigation errors.
+Fix database errors.
+Repair patient attachment handling.
+Repair the CBCT import and viewing 
+workflow.
+PHASE 3 — DESIGN SYSTEM
+Create centralized design tokens.
+Redesign navigation.
+Improve dashboard.
+Redesign patient profile.
+Redesign clinical screens.
+PHASE 4 — CLINICAL FEATURES
+Improve odontogram.
+Improve treatment planning.
+Improve clinical records.
+Improve prescriptions.
+
+\n=== PAGE 53 ===\nImprove imaging management.
+PHASE 5 — CBCT ADVANCED DEVELOPMENT
+DICOM series reconstruction.
+MPR.
+Spatial synchronization.
+Measurement tools.
+3D volume rendering.
+Performance optimization.
+Validation.
+PHASE 6 — FINANCIAL AND ADMINISTRATIVE 
+MODULES
+Finance.
+Doctors.
+Staff.
+Laboratories.
+Inventory.
+Analytics.
+
+\n=== PAGE 54 ===\nPHASE 7 — SECURITY AND BACKUP
+Permissions.
+Audit logs.
+Encryption.
+Backup.
+Restore.
+PHASE 8 — TESTING AND RELEASE
+Run tests.
+Verify critical workflows.
+Build release artifacts.
+Document remaining limitations.
+Do not attempt to implement everything in one 
+enormous untested change.
+Work incrementally and maintain a buildable 
+project at each major milestone.
+26. STRICT ENGINEERING RULES
+
+\n=== PAGE 55 ===\nNever remove a working feature without 
+explicit approval.
+Never delete user data.
+Never replace a functional module with a 
+static mockup.
+Never use hardcoded financial figures in 
+production.
+Never use fake DICOM data in production.
+Never assume DICOM slice ordering from 
+filenames alone.
+Never claim 3D reconstruction if only 2D 
+images are displayed.
+Never claim clinical accuracy without 
+validation.
+Never ignore platform-specific limitations.
+Never introduce unnecessary dependencies.
+Never disable tests to make a build pass.
+Never silently discard failed imports.
+Always report errors honestly.
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+\n=== PAGE 56 ===\nAlways explain major architectural changes.
+Keep all modifications maintainable and 
+documented.
+If a required feature cannot be implemented 
+correctly with the current architecture, explain 
+the technical limitation and propose the safest 
+implementation.
+27. FINAL DELIVERY 
+REQUIREMENTS
+At the end of the development process, provide 
+a detailed report:
+A. What was found in the original application.
+B. What was repaired.
+C. What was redesigned.
+D. What new features were implemented.
+E. How CBCT import works.
+F. How DICOM reconstruction works.
+G. Whether MPR is fully functional.
+14.
+15.
+\n=== PAGE 57 ===\nH. Whether 3D volume rendering is fully 
+functional.
+I. Which measurements are supported and how 
+they are calibrated.
+J. Which platforms were actually tested.
+K. Test results.
+L. Remaining issues.
+M. Exact build artifact locations.
+N. Installation instructions.
+O. Recommended next development steps.
+Separate each feature into:
+Implemented and tested.
+Implemented but not fully validated.
+Partially implemented.
+Not implemented.
+Do not describe planned features as completed 
+features.
+
+\n=== PAGE 58 ===\n28. START NOW
+Start with the complete project audit.
+Do not immediately rewrite the application.
+First inspect the existing source code, 
+dependencies, database, CBCT implementation, 
+and platform configuration.
+Then create the audit report and an 
+implementation plan.
+After that, begin implementing the highest-
+priority repairs, starting with the CBCT failure 
+and preservation of existing patient data.
+Your goal is to deliver a real, stable, premium 
+dental clinic management application — not 
+merely a visually attractive prototype.
+PROJECT NAME: GHOSN DENTAL CLINIC — 
+NEXT GENERATION
+PRIMARY PRIORITIES:
+Preserve existing functionality and patient 1.
+\n=== PAGE 59 ===\ndata.
+Repair CBCT/DICOM workflow.
+Implement technically correct MPR and 3D 
+rendering.
+Deliver premium clinical UI/UX.
+Improve financial and clinic management.
+Ensure reliability, security, and maintainability.
+Begin by inspecting the repository and reporting 
+your findings.
+2.
+3.
+4.
+5.
+6.

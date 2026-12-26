@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536250784344",
+    "project_id": "my-ghoson-dentalclinic",
+    "storage_bucket": "my-ghoson-dentalclinic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536250784344:android:cb296240b311d93ff6082d",
+        "android_client_info": {
+          "package_name": "com.clinic.dental_clinic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM7dogO9Qe2DcEK2SOsI14gnljkKZkqv0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
